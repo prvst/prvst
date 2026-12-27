@@ -1,8 +1,5 @@
 I'm a **Principal Scientist and Group Leader** based in the San Francisco Bay Area, California. At **Genentech**, I develop scalable proteomics and multi-omics platforms that connect complex biological data with translational research and drug discovery.
 
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-8228-5374)
-[![Bluesky](https://img.shields.io/badge/Bluesky-@prvst-0285FF?logo=bluesky&logoColor=white)](https://bsky.app/profile/prvst.bsky.social)
-
 ## About me
 
 - 🧬 Building reproducible platforms for proteomics, proteogenomics, and multi-omics research
