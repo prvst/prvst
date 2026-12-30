@@ -18,16 +18,6 @@ I write and contribute to scientific and open-source software used across the pr
 - [**Philosopher**](https://github.com/Nesvilab/philosopher) — peptide, protein, and post-translational modification validation
 - [**BioContainers**](https://github.com/BioContainers) — portable and reproducible bioinformatics software through containers
 
-## Research and software focus
-
-- Proteomics and proteogenomics
-- Scalable, reproducible data platforms
-- High-throughput biological data analysis
-- Scientific infrastructure and developer tooling
-- AI-assisted scientific software development
-- Agent-first engineering and workflow automation
-- Turning complex biological data into actionable insights
-
 ## Tools and technologies
 
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Perl](https://img.shields.io/badge/Perl-39457E?logo=perl&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black) ![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?logo=archlinux&logoColor=white) ![FreeBSD](https://img.shields.io/badge/FreeBSD-AB2B28?logo=freebsd&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![Neovim](https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white) ![AI](https://img.shields.io/badge/AI-Assisted_Development-5C3EE8) ![Agents](https://img.shields.io/badge/Agent--First-Development-6F42C1)
